@@ -25,7 +25,7 @@ Apply or remove potion effects on yourself or other players.
 ```
 /potion <effect> [duration] [power] [player]
 /potion list
-/potion clear [player]
+/potion clear <effect/all> [player]
 ```
 
 **Examples:**
@@ -48,11 +48,13 @@ Apply or remove potion effects on yourself or other players.
 # List all available effects with your tier
 /potion list
 
-# Clear all your active potion effects
-/potion clear
+# Clear effect or all or your active potion effects
+/potion clear effect
+/potion clear all
 
 # Clear another player's effects
-/potion clear PlayerName
+/potion clear effect PlayerName
+/potion clear all PlayerName
 ```
 
 **Parameters:**
